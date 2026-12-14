@@ -1,2 +1,2 @@
-a=10,b=70
+a=10,b=60
 print("result=",a+b)
